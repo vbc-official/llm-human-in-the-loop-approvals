@@ -1,0 +1,17 @@
+{
+  "name": "llm-human-in-the-loop-approvals",
+  "displayName": "Human-in-the-Loop Approval Gates for High-Risk Agent Actions (Cổng phê duyệt Human-in-the-Loop cho hành động Agent rủi ro cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-human-in-the-loop-approvals",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Human-in-the-Loop Approval Gates for High-Risk Agent Actions | Cổng phê duyệt Human-in-the-Loop cho hành động Agent rủi ro cao - Thiết kế cổng phê duyệt Human-in-the-Loop (HITL) bất",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-human-in-the-loop-approvals (Cổng phê duyệt Human-in-the-Loop cho hành động Agent rủi ro cao) to my current task",
+    "Validate inputs and checklist for llm-human-in-the-loop-approvals"
+  ]
+}
